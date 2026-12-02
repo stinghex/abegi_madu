@@ -1,0 +1,440 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abiduzzaman Mahadi | Science Student & Future Doctor</title>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="dna-loader">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <p class="loader-text">INITIALIZING PORTFOLIO...</p>
+        </div>
+    </div>
+
+    <!-- Mouse Following Glow -->
+    <div id="cursor-glow" class="cursor-glow"></div>
+
+    <!-- Animated Aurora & Particles Background -->
+    <div class="aurora-bg">
+        <div class="aurora-blob blob-1"></div>
+        <div class="aurora-blob blob-2"></div>
+        <div class="aurora-blob blob-3"></div>
+    </div>
+    <div id="particles-js"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-dot"></span>
+                Mahadi<span class="gradient-text">.dev</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#academics" class="nav-link">Academics</a>
+                <a href="#vision" class="nav-link">Future Doctor</a>
+                <a href="#badminton" class="nav-link">Badminton</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 1: Hero -->
+        <section id="home" class="hero section">
+            <div class="container hero-grid">
+                <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="status-badge">
+                        <span class="pulse-dot"></span>
+                        Class 11 Science Student
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <br>
+                        <span class="gradient-text">Abiduzzaman Mahadi</span>
+                    </h1>
+                    <div class="typing-container">
+                        <span class="typing-prefix">I am a </span>
+                        <span id="typed-text" class="typed-text"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                    <p class="hero-subtitle">
+                        Exploring the laws of science, mastering the badminton court, and building the foundation to serve humanity through medicine.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#about" class="btn btn-primary">
+                            <span>Explore Journey</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-glass">
+                            <span>Contact Me</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual" data-aos="zoom-in" data-aos-duration="1200">
+                    <div class="profile-frame floating">
+                        <div class="profile-glow"></div>
+                        <div class="profile-ring"></div>
+                        <img src="mahadi.jpg" alt="Abiduzzaman Mahadi" class="profile-img" onerror="this.src='https://ui-avatars.com/api/?name=Abiduzzaman+Mahadi&background=7C3AED&color=fff&size=512'">
+                        <div class="floating-badge badge-top">
+                            <i class="fas fa-dna"></i> Future MD
+                        </div>
+                        <div class="floating-badge badge-bottom">
+                            <i class="fas fa-medal"></i> Athlete
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: About Me -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-tag">Introduction</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                </div>
+
+                <div class="glass-card about-card tilt-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="about-grid">
+                        <div class="about-icon-box">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="about-text-content">
+                            <p class="about-lead">
+                                "I am <strong>Abiduzzaman Mahadi</strong>, a Class 11 Science student with a deep interest in science, learning, critical thinking and personal growth. My goal is to become a doctor and contribute to society through healthcare and compassion."
+                            </p>
+                            <div class="school-banner">
+                                <div class="school-icon">
+                                    <i class="fas fa-school"></i>
+                                </div>
+                                <div class="school-info">
+                                    <span class="school-label">Current Institution</span>
+                                    <a href="https://rajcpsc.edu.bd/" target="_blank" rel="noopener noreferrer" class="school-link">
+                                        Rajshahi Cantonment Public School and College
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Academic Excellence -->
+        <section id="academics" class="section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-tag">Core Strengths</span>
+                    <h2 class="section-title">Academic <span class="gradient-text">Excellence</span></h2>
+                </div>
+
+                <div class="academics-grid">
+                    <!-- Card 1: Mathematics -->
+                    <div class="glass-card subject-card tilt-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-glow purple"></div>
+                        <div class="subject-icon math-icon">
+                            <i class="fas fa-square-root-variable"></i>
+                        </div>
+                        <h3>Mathematics</h3>
+                        <p class="subject-desc">Mathematics sharpens logical thinking and problem-solving abilities.</p>
+                        <div class="fact-box">
+                            <span class="fact-label"><i class="fas fa-sparkles"></i> Fascinating Fact</span>
+                            <p>Euler’s Identity is considered one of the most beautiful equations in mathematics.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Physics -->
+                    <div class="glass-card subject-card tilt-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-glow cyan"></div>
+                        <div class="subject-icon physics-icon">
+                            <i class="fas fa-atom"></i>
+                        </div>
+                        <h3>Physics</h3>
+                        <p class="subject-desc">Physics explains the laws governing the universe.</p>
+                        <div class="fact-box">
+                            <span class="fact-label"><i class="fas fa-bolt"></i> Fascinating Fact</span>
+                            <p>Light travels at approximately 299,792,458 meters per second in a vacuum.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Chemistry -->
+                    <div class="glass-card subject-card tilt-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-glow pink"></div>
+                        <div class="subject-icon chem-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h3>Chemistry</h3>
+                        <p class="subject-desc">Chemistry reveals how matter interacts and transforms.</p>
+                        <div class="fact-box">
+                            <span class="fact-label"><i class="fas fa-gem"></i> Fascinating Fact</span>
+                            <p>Diamonds and graphite are both composed entirely of carbon.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Biology -->
+                    <div class="glass-card subject-card tilt-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="card-glow emerald"></div>
+                        <div class="subject-icon bio-icon">
+                            <i class="fas fa-dna"></i>
+                        </div>
+                        <h3>Biology</h3>
+                        <p class="subject-desc">Biology explores life from cells to ecosystems.</p>
+                        <div class="fact-box">
+                            <span class="fact-label"><i class="fas fa-brain"></i> Fascinating Fact</span>
+                            <p>The human brain contains roughly 86 billion neurons.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: Future Doctor -->
+        <section id="vision" class="section">
+            <div class="container">
+                <div class="glass-card doctor-showcase" data-aos="fade-up">
+                    <div class="doctor-grid">
+                        <div class="doctor-content">
+                            <div class="medical-pill">
+                                <i class="fas fa-heartbeat pulse-heart"></i>
+                                <span>Life Mission & Calling</span>
+                            </div>
+                            <h2 class="section-title">Future <span class="gradient-text">Doctor</span></h2>
+                            <blockquote class="vision-quote">
+                                "My ambition is to become a doctor and dedicate my life to helping others through medical knowledge, compassion and service."
+                            </blockquote>
+                            <div class="medical-pillars">
+                                <div class="pillar-item">
+                                    <i class="fas fa-stethoscope"></i>
+                                    <span>Clinical Excellence</span>
+                                </div>
+                                <div class="pillar-item">
+                                    <i class="fas fa-hand-holding-heart"></i>
+                                    <span>Human Compassion</span>
+                                </div>
+                                <div class="pillar-item">
+                                    <i class="fas fa-microscope"></i>
+                                    <span>Lifelong Research</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dna-visual-container">
+                            <div class="dna-helix" id="dna-helix">
+                                <!-- Generated dynamically via JS for smooth 3D DNA strand -->
+                            </div>
+                            <div class="ecg-line">
+                                <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+                                    <polyline fill="none" stroke="url(#ecg-grad)" stroke-width="3"
+                                        points="0,50 120,50 140,50 155,20 175,85 195,10 215,70 230,50 350,50 370,50 385,20 405,85 425,10 445,70 460,50 500,50" />
+                                    <defs>
+                                        <linearGradient id="ecg-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#06B6D4" />
+                                            <stop offset="50%" stop-color="#7C3AED" />
+                                            <stop offset="100%" stop-color="#F472B6" />
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: Badminton Journey -->
+        <section id="badminton" class="section badminton-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-tag">Athletics & Discipline</span>
+                    <h2 class="section-title">Badminton <span class="gradient-text">Journey</span></h2>
+                </div>
+
+                <div class="glass-card badminton-card" data-aos="fade-up" data-aos-delay="150">
+                    <!-- Animated Court Lines & Shuttlecock -->
+                    <div class="court-bg">
+                        <div class="court-line-v"></div>
+                        <div class="court-line-h"></div>
+                    </div>
+
+                    <div class="badminton-grid">
+                        <div class="shuttle-stage">
+                            <div class="shuttle-orbit">
+                                <div class="shuttlecock-animated">
+                                    <!-- Custom SVG Shuttlecock -->
+                                    <svg viewBox="0 0 100 100" class="shuttle-svg">
+                                        <defs>
+                                            <linearGradient id="shuttleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#06B6D4"/>
+                                                <stop offset="100%" stop-color="#7C3AED"/>
+                                            </linearGradient>
+                                        </defs>
+                                        <!-- Feathers -->
+                                        <polygon points="20,15 45,55 35,60 10,25" fill="rgba(255,255,255,0.85)" stroke="#06B6D4" stroke-width="1.5"/>
+                                        <polygon points="35,10 52,52 44,56 24,16" fill="rgba(255,255,255,0.95)" stroke="#06B6D4" stroke-width="1.5"/>
+                                        <polygon points="50,10 58,52 50,54 40,12" fill="rgba(255,255,255,0.9)" stroke="#06B6D4" stroke-width="1.5"/>
+                                        <polygon points="65,15 64,54 56,52 56,12" fill="rgba(255,255,255,0.8)" stroke="#06B6D4" stroke-width="1.5"/>
+                                        <!-- Cork Base -->
+                                        <path d="M35,58 Q50,82 66,54 Z" fill="url(#shuttleGrad)"/>
+                                        <ellipse cx="50.5" cy="56" rx="16" ry="4" transform="rotate(-12 50.5 56)" fill="#F472B6"/>
+                                    </svg>
+                                </div>
+                                <div class="smash-trail"></div>
+                            </div>
+                        </div>
+
+                        <div class="badminton-content">
+                            <p class="badminton-text">
+                                "Beyond academics, badminton has been a significant part of my life. Participating in district-level and inter-school competitions has strengthened discipline, resilience, confidence and teamwork."
+                            </p>
+
+                            <div class="achievements-list">
+                                <div class="achievement-badge tilt-card">
+                                    <div class="badge-icon gold">
+                                        <i class="fas fa-trophy"></i>
+                                    </div>
+                                    <div class="badge-details">
+                                        <span class="badge-tier">District Level</span>
+                                        <h4>District-Level Badminton Competitions</h4>
+                                        <p>Official Competitive Participant</p>
+                                    </div>
+                                </div>
+
+                                <div class="achievement-badge tilt-card">
+                                    <div class="badge-icon cyan">
+                                        <i class="fas fa-award"></i>
+                                    </div>
+                                    <div class="badge-details">
+                                        <span class="badge-tier">Inter-School</span>
+                                        <h4>Inter-School Badminton Competitions</h4>
+                                        <p>School Representative & Competitor</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: Achievement Counters -->
+        <section id="stats" class="section">
+            <div class="container">
+                <div class="stats-grid" data-aos="fade-up">
+                    <div class="glass-card stat-card tilt-card">
+                        <div class="stat-number gradient-text" data-target="4" data-suffix="+">0</div>
+                        <div class="stat-label">Favorite Subjects</div>
+                    </div>
+
+                    <div class="glass-card stat-card tilt-card">
+                        <div class="stat-number gradient-text" data-target="2" data-suffix="">0</div>
+                        <div class="stat-label">Competitive Levels</div>
+                    </div>
+
+                    <div class="glass-card stat-card tilt-card">
+                        <div class="stat-number gradient-text" data-target="1" data-suffix="">0</div>
+                        <div class="stat-label">Future Dream</div>
+                    </div>
+
+                    <div class="glass-card stat-card tilt-card">
+                        <div class="stat-number gradient-text infinity-symbol">∞</div>
+                        <div class="stat-label">Curiosity</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: Contact -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-tag">Connect</span>
+                    <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                    <p class="section-desc">Feel free to reach out for academic discussions, badminton matches, or a friendly chat.</p>
+                </div>
+
+                <div class="contact-grid" data-aos="fade-up" data-aos-delay="150">
+                    <a href="https://www.facebook.com/share/1DhWCsuyZx/" target="_blank" rel="noopener noreferrer" class="glass-card contact-card fb-card tilt-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Facebook</h3>
+                            <p>Connect on Facebook</p>
+                        </div>
+                        <div class="contact-arrow">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/m_a_h_a_d_i_03/" target="_blank" rel="noopener noreferrer" class="glass-card contact-card ig-card tilt-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Instagram</h3>
+                            <p>@m_a_h_a_d_i_03</p>
+                        </div>
+                        <div class="contact-arrow">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- SECTION 8: Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Abiduzzaman Mahadi</h3>
+                <p>Class 11 Science Student</p>
+                <p class="footer-school">Rajshahi Cantonment Public School and College</p>
+            </div>
+            <div class="footer-divider"></div>
+            <p class="footer-tagline">Made with passion and dedication.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
